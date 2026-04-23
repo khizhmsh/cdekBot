@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-community
+langchain-openai
+langchain-huggingface
+langchain-chroma
+langchain-text-splitters
+chromadb
+python-dotenv
+pydantic-settings
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=1.11.0
+sentence-transformers
+deep-translator==1.11.4
