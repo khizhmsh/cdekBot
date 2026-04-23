@@ -79,8 +79,8 @@
    ```
 
 4. **Проверьте работу**
-   - 📚 Документация API: http://localhost:8000/docs
-   - 🔌 API доступен на: http://localhost:8000
+   - Документация API: http://localhost:8000/docs
+   - API доступен на: http://localhost:8000
 
 ---
 
